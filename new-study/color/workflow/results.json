@@ -1,0 +1,110 @@
+{
+  "xterm_16_to_255": {
+    "image": {
+      "width": 768,
+      "height": 512,
+      "uniqueRgb": 72079,
+      "pixelsPerMode": 393216,
+      "nativeScanMismatches": 0,
+      "transparentPixelsWithSentinel": 0
+    },
+    "groups": {
+      "uniform_rgb": {
+        "queries": 2048,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      },
+      "neutral_axis": {
+        "queries": 256,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      },
+      "palette_exact": {
+        "queries": 240,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      },
+      "palette_jitter": {
+        "queries": 240,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      },
+      "cube_axis_midpoints": {
+        "queries": 180,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      },
+      "kodim23_stride_997": {
+        "queries": 395,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 1,
+        "first_disagreement": {
+          "rgb": [
+            60,
+            52,
+            39
+          ],
+          "image_q_slot": 220,
+          "gen1_slot": 221
+        }
+      }
+    },
+    "sharma_fixture_misses": []
+  },
+  "pixworld_canvas_0": {
+    "image": {
+      "width": 768,
+      "height": 512,
+      "uniqueRgb": 72079,
+      "pixelsPerMode": 393216,
+      "nativeScanMismatches": 0,
+      "transparentPixelsWithSentinel": 0
+    },
+    "groups": {
+      "uniform_rgb": {
+        "queries": 2048,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 1,
+        "first_disagreement": {
+          "rgb": [
+            163,
+            22,
+            232
+          ],
+          "image_q_slot": 26,
+          "gen1_slot": 29
+        }
+      },
+      "neutral_axis": {
+        "queries": 256,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      },
+      "palette_exact": {
+        "queries": 30,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      },
+      "palette_jitter": {
+        "queries": 30,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      },
+      "kodim23_stride_997": {
+        "queries": 395,
+        "native_vs_gen1_score_on_native_lab": 0,
+        "native_vs_full_gen1": 0,
+        "first_disagreement": null
+      }
+    },
+    "sharma_fixture_misses": []
+  }
+}

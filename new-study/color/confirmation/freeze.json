@@ -1,0 +1,31 @@
+{
+  "seed": 294612,
+  "mode": "41 paired fresh-process suites, two warmups and minimum 1ms, per-call palette setup; four contrasts included in correction",
+  "sha256": {
+    "PROTOCOL.md": "dd8e3995248e4f7bb5045bce0f2367700983f8edb0ae7ff6ce61b1a9cb36a282",
+    "data/manifest.json": "64747750094b1c4ab163fe70fc79a94e3a01bdf164d7fce273dd8db314a76403",
+    "measurement/bench.py": "d5fcc502cfcbd7977a96735d32606a63859abec42b0799f22b137b4c7543281c",
+    "measurement/paired.c": "8a3218fc495250ece2f12e5b856b40cf85db0cb361ee0c399bd35edadba296ab",
+    "confirmation/run.py": "8d0b16687ac850e8a1be02db1eb72b288b0a3f6620d40811ac1aa4fa8b6d0d96",
+    "confirmation/build.sh": "4e066412ea68760f2a0a462f13c36b01eba2d260f9a1580c39d7a6824f6930fd",
+    "angular/rotation.inc": "1bd1f55cb69129669b63b16cf31789c73e5fee82ceea4398e2a7735a92b16961",
+    "angular/angular.c": "b6700c04527415a4e397ffee2f66befaf104a8a6f4f31e3ebba05a8ecaf4d4b2",
+    "solver/prune.h": "b929450741615a0497dabdc9198dc90ad8f15add8957d4c666f048f1c1d27bd1",
+    "solver/prune.c": "3a41f80d450dd540c98f3ab4bfa2a101bff4fd8b91dffd87fbea8bd09c9f1025",
+    "index/indexed.c": "b2ca80ea8cfa102d821df89f61f7f8b6fb26fca4f7873a7e6d401e299ea33976",
+    "rival/rival.c": "157dffd5eadae93fde23fc1f96b1773e8eb797f9001757db99b6edcccccf3e46",
+    "rival/rival.h": "6d8b8e51539c07b2505cf08b0d081aa2807d1f3c235de0c6f3f7d546d7b88f13",
+    "published/upstream.c": "758ca4e0dee4d422a29131c48454a50f42f6d56fbb6e26ea8dd37d747ff4255d",
+    "published/adapter.c": "d58e16c6924fb601b26c6c4a9e087d9f564478c0d3afb777bb93d182f1564ef8",
+    "published/sharma.inc": "24af51c77b8fb4c27b9552b335f8b14289385c31d5047d111cd4a5afa7618d63",
+    "oracle/oracle.h": "b36adc68fa8366fa86d3659c3713739ea29e27c47f7898db2a2f025db5506da3",
+    "oracle/oracle.c": "365505b6b9bab1c58c57d83b4a4b861cc9fd576cd246d6b80afaa30c72c72fe9",
+    "confirmation/build/prune.so": "1e0744e03fbf494dc1721426ee0211358ee019ee908fac8f84494bbd015d2c58",
+    "confirmation/build/oracle.so": "80b6e4a243140ecc3e6c7f10573f3178bffb9449fbd1792020bfb75b65fd7a0d",
+    "confirmation/build/indexed.so": "1b8992da05d4bf7bfe01898de16a85b8fb5f04cd3e31806eff5d9d1936869042",
+    "confirmation/build/rival.so": "de527763f8c92897d80507cb43b85b032bdc6fd2ea126f66ec0ebc6bce39554a",
+    "confirmation/build/angular.so": "ceff8976e1feca82ab657c498f1e280fb968ba14581363322cdb77217bf9e280",
+    "confirmation/build/paired": "4b150729df8e2f337e5bf093a770e24ad4117bf40b930581f79725b8b37f2542",
+    "confirmation/build/adapter.so": "ddfdf77fda2a532af63b3392af53c11e5fe730cea914aff53354fe6a61a03772"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "tiny-dungeon": {
+    "n": 16384,
+    "sha256": "625d3750d46560f3cfd0bdffe59c96eec53305bd7d00ab2c4a0a03bfd471e6dd",
+    "mismatches": {
+      "angular": 0,
+      "published": 0,
+      "rival": 0,
+      "indexed": 0,
+      "prune": 0
+    }
+  },
+  "chelsea": {
+    "n": 16384,
+    "sha256": "a528f54b521d27acf6d036c9d97ff09dd39577de5b57a5ff3f2cb1ae9f6137aa",
+    "mismatches": {
+      "angular": 0,
+      "published": 0,
+      "rival": 0,
+      "indexed": 0,
+      "prune": 0
+    }
+  },
+  "pixel-platformer": {
+    "n": 4096,
+    "sha256": "19f1665965a141617f635d6c70929475311f4b5cc4381f9c68bed2c14d80a18a",
+    "mismatches": {
+      "angular": 0,
+      "published": 0,
+      "rival": 0,
+      "indexed": 0,
+      "prune": 0
+    }
+  },
+  "repeated": {
+    "n": 16384,
+    "sha256": "b65759618a85afa68618ec1b082933d98b07355c681624d71bbaa6527621c177",
+    "mismatches": {
+      "angular": 0,
+      "published": 0,
+      "rival": 0,
+      "indexed": 0,
+      "prune": 0
+    }
+  },
+  "unique": {
+    "n": 16384,
+    "sha256": "479018a622917adb93f36b41d9061255860bb96667f927f14f8a2fd0a681b008",
+    "mismatches": {
+      "angular": 0,
+      "published": 0,
+      "rival": 0,
+      "indexed": 0,
+      "prune": 0
+    }
+  }
+}

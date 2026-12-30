@@ -1,0 +1,55 @@
+table probes=2098176 max abs error=4.53590054406e-10 at cell 1023 x=1
+astronaut image / astronaut palette pixels=4096 palette=256 pairs=1048576 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=111872 antipodal=106 wrap=0 table=358965 skipped=577633
+ min bisector length squared=2.87887337389e-11 min positive-cos |sin|=6.73699038538e-07
+ max squared score error=5.42988118468e-07 at offset 2897 (169,54,127) palette[165]=(80,104,108) full_sq max error=7.27595761418e-12
+ min squared winner gap=0.00166684180516 at offset 857 indices 5,21
+astronaut image / coffee palette pixels=4096 palette=64 pairs=262144 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=27968 antipodal=47 wrap=0 table=94221 skipped=139908
+ min bisector length squared=1.77618771062e-09 min positive-cos |sin|=7.94437502882e-06
+ max squared score error=6.23792175247e-07 at offset 2969 (184,62,147) palette[21]=(83,134,139) full_sq max error=5.00222085975e-12
+ min squared winner gap=0.000438949128807 at offset 3571 indices 44,43
+astronaut image / tiny-town palette pixels=4096 palette=128 pairs=524288 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=59595 antipodal=129 wrap=0 table=209915 skipped=254649
+ min bisector length squared=1.84689947375e-12 min positive-cos |sin|=1.33304292994e-05
+ max squared score error=2.3680695449e-07 at offset 1590 (168,171,173) palette[2]=(4,8,172) full_sq max error=5.91171556152e-12
+ min squared winner gap=0.0194291843068 at offset 514 indices 1,2
+coffee image / astronaut palette pixels=16384 palette=256 pairs=4194304 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=0 antipodal=190 wrap=0 table=1465210 skipped=2728904
+ min bisector length squared=3.62912890907e-12 min positive-cos |sin|=3.43391710183e-07
+ max squared score error=4.77708908875e-07 at offset 11987 (214,233,248) palette[225]=(16,28,212) full_sq max error=9.09494701773e-12
+ min squared winner gap=0.000150031793851 at offset 14623 indices 63,79
+coffee image / coffee palette pixels=16384 palette=64 pairs=1048576 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=0 antipodal=209 wrap=0 table=361683 skipped=686684
+ min bisector length squared=6.07339322764e-11 min positive-cos |sin|=7.86465125361e-07
+ max squared score error=4.02481873607e-07 at offset 8411 (242,255,255) palette[52]=(139,10,80) full_sq max error=5.91171556152e-12
+ min squared winner gap=0.00172830005374 at offset 9693 indices 51,50
+coffee image / tiny-town palette pixels=16384 palette=128 pairs=2097152 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=16384 antipodal=2 wrap=0 table=937376 skipped=1143390
+ min bisector length squared=6.12665767134e-08 min positive-cos |sin|=1.28181615853e-07
+ max squared score error=4.122161954e-07 at offset 11987 (214,233,248) palette[7]=(16,40,184) full_sq max error=6.36646291241e-12
+ min squared winner gap=0.00177108698455 at offset 6693 indices 111,110
+tiny-town image / astronaut palette pixels=16384 palette=256 pairs=4194304 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=0 antipodal=731 wrap=0 table=3440213 skipped=753360
+ min bisector length squared=7.13675083991e-11 min positive-cos |sin|=3.41095953442e-05
+ max squared score error=7.06699665898e-07 at offset 10577 (127,199,225) palette[240]=(0,0,240) full_sq max error=5.45696821064e-12
+ min squared winner gap=0.0218199381737 at offset 51 indices 252,237
+tiny-town image / coffee palette pixels=16384 palette=64 pairs=1048576 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=0 antipodal=126 wrap=0 table=695182 skipped=353268
+ min bisector length squared=4.44784915779e-12 min positive-cos |sin|=0.000632292600656
+ max squared score error=5.47077434021e-07 at offset 10577 (127,199,225) palette[57]=(139,0,139) full_sq max error=4.54747350886e-12
+ min squared winner gap=0.243324980489 at offset 4988 indices 54,53
+tiny-town image / tiny-town palette pixels=16384 palette=128 pairs=2097152 API mismatches=0 raw mismatches=0
+ adjacent strict raw order inversions=0
+ branches achromatic=16384 antipodal=391 wrap=0 table=1803716 skipped=276661
+ min bisector length squared=1.37451798052e-08 min positive-cos |sin|=0.000271027223185
+ max squared score error=5.16744876222e-07 at offset 10577 (127,199,225) palette[1]=(4,0,172) full_sq max error=5.45696821064e-12
+ min squared winner gap=0.00572020647893 at offset 2412 indices 33,35

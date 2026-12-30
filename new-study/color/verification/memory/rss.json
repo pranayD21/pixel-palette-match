@@ -1,0 +1,82 @@
+{
+  "host": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "macos_build": "26B131",
+  "page_bytes": 16384,
+  "freeze_sha256": "977eda83f90b08b50ca9b5ef5915ca69f18774f36eaff45fe619c1398c8d1478",
+  "verified_frozen_files": 25,
+  "fixture": "chelsea",
+  "pixels": 16384,
+  "palette_entries": 128,
+  "image_sha256": "b06687dee091f36ff0875fa37f143d39e2c4f55ba9075425537a4f22e32a2f0d",
+  "palette_sha256": "f089a3e74de64c46bdbd472050776c7efacc19d3655b8427fb6f125785f5bf7f",
+  "expected_indices_sha256": "a528f54b521d27acf6d036c9d97ff09dd39577de5b57a5ff3f2cb1ae9f6137aa",
+  "unique_rgb": 10594,
+  "results": {
+    "angular": {
+      "calls": 1,
+      "oracle_agreement": true,
+      "before_load_rss_bytes": 1998848,
+      "before_call_rss_bytes": 2048000,
+      "after_call_rss_bytes": 2146304,
+      "before_call_peak_rss_bytes": 2097152,
+      "after_call_peak_rss_bytes": 2146304,
+      "library_file_bytes": 67000,
+      "library_sha256": "ceff8976e1feca82ab657c498f1e280fb968ba14581363322cdb77217bf9e280"
+    },
+    "published": {
+      "calls": 1,
+      "oracle_agreement": true,
+      "before_load_rss_bytes": 1998848,
+      "before_call_rss_bytes": 2048000,
+      "after_call_rss_bytes": 2310144,
+      "before_call_peak_rss_bytes": 2097152,
+      "after_call_peak_rss_bytes": 2310144,
+      "library_file_bytes": 34072,
+      "library_sha256": "ddfdf77fda2a532af63b3392af53c11e5fe730cea914aff53354fe6a61a03772"
+    },
+    "rival": {
+      "calls": 1,
+      "oracle_agreement": true,
+      "before_load_rss_bytes": 1998848,
+      "before_call_rss_bytes": 2048000,
+      "after_call_rss_bytes": 2064384,
+      "before_call_peak_rss_bytes": 2097152,
+      "after_call_peak_rss_bytes": 2097152,
+      "library_file_bytes": 33848,
+      "library_sha256": "de527763f8c92897d80507cb43b85b032bdc6fd2ea126f66ec0ebc6bce39554a"
+    },
+    "indexed": {
+      "calls": 1,
+      "oracle_agreement": true,
+      "before_load_rss_bytes": 1998848,
+      "before_call_rss_bytes": 2048000,
+      "after_call_rss_bytes": 2621440,
+      "before_call_peak_rss_bytes": 2097152,
+      "after_call_peak_rss_bytes": 2621440,
+      "library_file_bytes": 33928,
+      "library_sha256": "1b8992da05d4bf7bfe01898de16a85b8fb5f04cd3e31806eff5d9d1936869042"
+    },
+    "prune": {
+      "calls": 1,
+      "oracle_agreement": true,
+      "before_load_rss_bytes": 1998848,
+      "before_call_rss_bytes": 2048000,
+      "after_call_rss_bytes": 2064384,
+      "before_call_peak_rss_bytes": 2097152,
+      "after_call_peak_rss_bytes": 2097152,
+      "library_file_bytes": 33912,
+      "library_sha256": "1e0744e03fbf494dc1721426ee0211358ee019ee908fac8f84494bbd015d2c58"
+    },
+    "oracle": {
+      "calls": 1,
+      "oracle_agreement": true,
+      "before_load_rss_bytes": 1998848,
+      "before_call_rss_bytes": 2048000,
+      "after_call_rss_bytes": 2048000,
+      "before_call_peak_rss_bytes": 2097152,
+      "after_call_peak_rss_bytes": 2097152,
+      "library_file_bytes": 33768,
+      "library_sha256": "80b6e4a243140ecc3e6c7f10573f3178bffb9449fbd1792020bfb75b65fd7a0d"
+    }
+  }
+}

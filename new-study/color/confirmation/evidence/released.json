@@ -1,0 +1,294 @@
+{
+  "times": [
+    {
+      "round": 1,
+      "job": "tiny-dungeon",
+      "method": "native",
+      "ns": 1248000
+    },
+    {
+      "round": 1,
+      "job": "tiny-dungeon",
+      "method": "released",
+      "ns": 7870375
+    },
+    {
+      "round": 1,
+      "job": "chelsea",
+      "method": "released",
+      "ns": 311590292
+    },
+    {
+      "round": 1,
+      "job": "chelsea",
+      "method": "native",
+      "ns": 24580209
+    },
+    {
+      "round": 1,
+      "job": "pixel-platformer",
+      "method": "native",
+      "ns": 631833
+    },
+    {
+      "round": 1,
+      "job": "pixel-platformer",
+      "method": "released",
+      "ns": 5514250
+    },
+    {
+      "round": 2,
+      "job": "tiny-dungeon",
+      "method": "released",
+      "ns": 6837542
+    },
+    {
+      "round": 2,
+      "job": "tiny-dungeon",
+      "method": "native",
+      "ns": 1164125
+    },
+    {
+      "round": 2,
+      "job": "chelsea",
+      "method": "native",
+      "ns": 24413291
+    },
+    {
+      "round": 2,
+      "job": "chelsea",
+      "method": "released",
+      "ns": 304615917
+    },
+    {
+      "round": 2,
+      "job": "pixel-platformer",
+      "method": "released",
+      "ns": 5223292
+    },
+    {
+      "round": 2,
+      "job": "pixel-platformer",
+      "method": "native",
+      "ns": 655166
+    },
+    {
+      "round": 3,
+      "job": "tiny-dungeon",
+      "method": "native",
+      "ns": 1367333
+    },
+    {
+      "round": 3,
+      "job": "tiny-dungeon",
+      "method": "released",
+      "ns": 7245500
+    },
+    {
+      "round": 3,
+      "job": "chelsea",
+      "method": "released",
+      "ns": 310523584
+    },
+    {
+      "round": 3,
+      "job": "chelsea",
+      "method": "native",
+      "ns": 24880000
+    },
+    {
+      "round": 3,
+      "job": "pixel-platformer",
+      "method": "native",
+      "ns": 680041
+    },
+    {
+      "round": 3,
+      "job": "pixel-platformer",
+      "method": "released",
+      "ns": 5120916
+    },
+    {
+      "round": 4,
+      "job": "tiny-dungeon",
+      "method": "released",
+      "ns": 7146167
+    },
+    {
+      "round": 4,
+      "job": "tiny-dungeon",
+      "method": "native",
+      "ns": 1208375
+    },
+    {
+      "round": 4,
+      "job": "chelsea",
+      "method": "native",
+      "ns": 24357083
+    },
+    {
+      "round": 4,
+      "job": "chelsea",
+      "method": "released",
+      "ns": 311322459
+    },
+    {
+      "round": 4,
+      "job": "pixel-platformer",
+      "method": "released",
+      "ns": 5423541
+    },
+    {
+      "round": 4,
+      "job": "pixel-platformer",
+      "method": "native",
+      "ns": 765000
+    },
+    {
+      "round": 5,
+      "job": "tiny-dungeon",
+      "method": "native",
+      "ns": 1227292
+    },
+    {
+      "round": 5,
+      "job": "tiny-dungeon",
+      "method": "released",
+      "ns": 7452917
+    },
+    {
+      "round": 5,
+      "job": "chelsea",
+      "method": "released",
+      "ns": 309343042
+    },
+    {
+      "round": 5,
+      "job": "chelsea",
+      "method": "native",
+      "ns": 24748709
+    },
+    {
+      "round": 5,
+      "job": "pixel-platformer",
+      "method": "native",
+      "ns": 723625
+    },
+    {
+      "round": 5,
+      "job": "pixel-platformer",
+      "method": "released",
+      "ns": 5223542
+    },
+    {
+      "round": 6,
+      "job": "tiny-dungeon",
+      "method": "released",
+      "ns": 7015875
+    },
+    {
+      "round": 6,
+      "job": "tiny-dungeon",
+      "method": "native",
+      "ns": 1235291
+    },
+    {
+      "round": 6,
+      "job": "chelsea",
+      "method": "native",
+      "ns": 24732459
+    },
+    {
+      "round": 6,
+      "job": "chelsea",
+      "method": "released",
+      "ns": 310300125
+    },
+    {
+      "round": 6,
+      "job": "pixel-platformer",
+      "method": "released",
+      "ns": 5241000
+    },
+    {
+      "round": 6,
+      "job": "pixel-platformer",
+      "method": "native",
+      "ns": 635250
+    },
+    {
+      "round": 7,
+      "job": "tiny-dungeon",
+      "method": "native",
+      "ns": 1157584
+    },
+    {
+      "round": 7,
+      "job": "tiny-dungeon",
+      "method": "released",
+      "ns": 6682125
+    },
+    {
+      "round": 7,
+      "job": "chelsea",
+      "method": "released",
+      "ns": 304969875
+    },
+    {
+      "round": 7,
+      "job": "chelsea",
+      "method": "native",
+      "ns": 26328500
+    },
+    {
+      "round": 7,
+      "job": "pixel-platformer",
+      "method": "native",
+      "ns": 1028875
+    },
+    {
+      "round": 7,
+      "job": "pixel-platformer",
+      "method": "released",
+      "ns": 6248292
+    },
+    {
+      "round": 8,
+      "job": "tiny-dungeon",
+      "method": "released",
+      "ns": 8468167
+    },
+    {
+      "round": 8,
+      "job": "tiny-dungeon",
+      "method": "native",
+      "ns": 1994750
+    },
+    {
+      "round": 8,
+      "job": "chelsea",
+      "method": "native",
+      "ns": 27576250
+    },
+    {
+      "round": 8,
+      "job": "chelsea",
+      "method": "released",
+      "ns": 313454042
+    },
+    {
+      "round": 8,
+      "job": "pixel-platformer",
+      "method": "released",
+      "ns": 5688125
+    },
+    {
+      "round": 8,
+      "job": "pixel-platformer",
+      "method": "native",
+      "ns": 684417
+    }
+  ],
+  "node": "v24.22.3",
+  "matching_png_bytes": true
+}

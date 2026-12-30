@@ -1,0 +1,207 @@
+{
+  "sharma_vectors": 34,
+  "sharma_max_error": 4.9498977271467126e-05,
+  "native_reference": {
+    "sharma_max_error": 4.949897727102304e-05,
+    "xterm_max_distance_error": 1.1368683772161603e-13,
+    "xterm_winner_mismatches": 0
+  },
+  "triangle_counterexample": {
+    "direct": 100.0,
+    "via_middle": 73.0385356358425
+  },
+  "xterm": {
+    "uniform_rgb": {
+      "queries": 2048,
+      "brute_pairs": 491520,
+      "rgb_or_fixed_seed_misses": 854,
+      "max_bound_minus_score_sq": 0.0,
+      "stages": {
+        "light": {
+          "chroma_terms": 77908,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 77908,
+          "mean_full": 38.041,
+          "max_full": 126,
+          "full_eliminated_percent": 84.15
+        },
+        "light_chroma": {
+          "chroma_terms": 77908,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 39533,
+          "mean_full": 19.303,
+          "max_full": 94,
+          "full_eliminated_percent": 91.957
+        },
+        "light_chroma_hue": {
+          "chroma_terms": 77908,
+          "joint_bound_evaluations": 37485,
+          "full_evaluations": 14273,
+          "mean_full": 6.969,
+          "max_full": 70,
+          "full_eliminated_percent": 97.096
+        }
+      }
+    },
+    "neutral_axis": {
+      "queries": 256,
+      "brute_pairs": 61440,
+      "rgb_or_fixed_seed_misses": 9,
+      "max_bound_minus_score_sq": 0.0,
+      "stages": {
+        "light": {
+          "chroma_terms": 1279,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 1279,
+          "mean_full": 4.996,
+          "max_full": 19,
+          "full_eliminated_percent": 97.918
+        },
+        "light_chroma": {
+          "chroma_terms": 1279,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 265,
+          "mean_full": 1.035,
+          "max_full": 2,
+          "full_eliminated_percent": 99.569
+        },
+        "light_chroma_hue": {
+          "chroma_terms": 1279,
+          "joint_bound_evaluations": 9,
+          "full_evaluations": 265,
+          "mean_full": 1.035,
+          "max_full": 2,
+          "full_eliminated_percent": 99.569
+        }
+      }
+    },
+    "palette_exact": {
+      "queries": 240,
+      "brute_pairs": 57600,
+      "rgb_or_fixed_seed_misses": 0,
+      "max_bound_minus_score_sq": 0.0,
+      "stages": {
+        "light": {
+          "chroma_terms": 240,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 240,
+          "mean_full": 1,
+          "max_full": 1,
+          "full_eliminated_percent": 99.583
+        },
+        "light_chroma": {
+          "chroma_terms": 240,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 240,
+          "mean_full": 1,
+          "max_full": 1,
+          "full_eliminated_percent": 99.583
+        },
+        "light_chroma_hue": {
+          "chroma_terms": 240,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 240,
+          "mean_full": 1,
+          "max_full": 1,
+          "full_eliminated_percent": 99.583
+        }
+      }
+    },
+    "palette_jitter": {
+      "queries": 240,
+      "brute_pairs": 57600,
+      "rgb_or_fixed_seed_misses": 25,
+      "max_bound_minus_score_sq": -2.4174369173124433e-09,
+      "stages": {
+        "light": {
+          "chroma_terms": 6253,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 6253,
+          "mean_full": 26.054,
+          "max_full": 89,
+          "full_eliminated_percent": 89.144
+        },
+        "light_chroma": {
+          "chroma_terms": 6253,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 1807,
+          "mean_full": 7.529,
+          "max_full": 45,
+          "full_eliminated_percent": 96.863
+        },
+        "light_chroma_hue": {
+          "chroma_terms": 6253,
+          "joint_bound_evaluations": 1567,
+          "full_evaluations": 520,
+          "mean_full": 2.167,
+          "max_full": 17,
+          "full_eliminated_percent": 99.097
+        }
+      }
+    },
+    "cube_axis_midpoints": {
+      "queries": 180,
+      "brute_pairs": 43200,
+      "rgb_or_fixed_seed_misses": 90,
+      "max_bound_minus_score_sq": -0.0012506152543210192,
+      "stages": {
+        "light": {
+          "chroma_terms": 6679,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 6679,
+          "mean_full": 37.106,
+          "max_full": 82,
+          "full_eliminated_percent": 84.539
+        },
+        "light_chroma": {
+          "chroma_terms": 6679,
+          "joint_bound_evaluations": 0,
+          "full_evaluations": 2781,
+          "mean_full": 15.45,
+          "max_full": 43,
+          "full_eliminated_percent": 93.562
+        },
+        "light_chroma_hue": {
+          "chroma_terms": 6679,
+          "joint_bound_evaluations": 2601,
+          "full_evaluations": 807,
+          "mean_full": 4.483,
+          "max_full": 17,
+          "full_eliminated_percent": 98.132
+        }
+      }
+    }
+  },
+  "equal_lightness_stress": {
+    "queries": 229,
+    "brute_pairs": 52670,
+    "rgb_or_fixed_seed_misses": 229,
+    "max_bound_minus_score_sq": 0.0,
+    "stages": {
+      "light": {
+        "chroma_terms": 52670,
+        "joint_bound_evaluations": 0,
+        "full_evaluations": 52670,
+        "mean_full": 230,
+        "max_full": 230,
+        "full_eliminated_percent": 0.0
+      },
+      "light_chroma": {
+        "chroma_terms": 52670,
+        "joint_bound_evaluations": 0,
+        "full_evaluations": 26978,
+        "mean_full": 117.808,
+        "max_full": 230,
+        "full_eliminated_percent": 48.779
+      },
+      "light_chroma_hue": {
+        "chroma_terms": 52670,
+        "joint_bound_evaluations": 26749,
+        "full_evaluations": 21133,
+        "mean_full": 92.284,
+        "max_full": 188,
+        "full_eliminated_percent": 59.877
+      }
+    }
+  }
+}

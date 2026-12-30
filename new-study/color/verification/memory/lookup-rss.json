@@ -1,0 +1,30 @@
+{
+  "host": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "macos_build": "26B131",
+  "page_bytes": 16384,
+  "freeze_sha256": "977eda83f90b08b50ca9b5ef5915ca69f18774f36eaff45fe619c1398c8d1478",
+  "verified_frozen_files": 25,
+  "fixture": "chelsea",
+  "pixels": 16384,
+  "palette_entries": 128,
+  "image_sha256": "b06687dee091f36ff0875fa37f143d39e2c4f55ba9075425537a4f22e32a2f0d",
+  "palette_sha256": "f089a3e74de64c46bdbd472050776c7efacc19d3655b8427fb6f125785f5bf7f",
+  "expected_indices_sha256": "a528f54b521d27acf6d036c9d97ff09dd39577de5b57a5ff3f2cb1ae9f6137aa",
+  "unique_rgb": 10594,
+  "controls_source_sha256": "853fee48af0c0cc539354922bfcbab6fa2952aca0cbe56300c03d18ae4ab9eb8",
+  "results": {
+    "lookup": {
+      "before_table_rss_bytes": 2015232,
+      "table_bytes": 16777216,
+      "calls": 1,
+      "oracle_agreement": true,
+      "before_load_rss_bytes": 7241728,
+      "before_call_rss_bytes": 7290880,
+      "after_call_rss_bytes": 7290880,
+      "before_call_peak_rss_bytes": 7340032,
+      "after_call_peak_rss_bytes": 7340032,
+      "library_file_bytes": 33896,
+      "library_sha256": "a5cdfe704e3c6ed1285c79f0142bb68cfd5a5ae2dd353439ae1d803aa8a5e3a6"
+    }
+  }
+}

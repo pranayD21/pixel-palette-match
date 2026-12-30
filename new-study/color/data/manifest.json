@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "sources": {
+    "sources/coffee.png": {
+      "sha256": "cc02f8ca188b167c775a7101b5d767d1e71792cf762c33d6fa15a4599b5a8de7",
+      "url": "https://raw.githubusercontent.com/scikit-image/scikit-image/e8a42ba85aaf5fd9322ef9ca51bc21063b22fcae/skimage/data/coffee.png",
+      "author": "Rachel Michetti",
+      "license": "CC0-1.0",
+      "metadata": "https://scikit-image.org/docs/0.25.x/api/skimage.data.html#skimage.data.coffee"
+    },
+    "sources/astronaut.png": {
+      "sha256": "88431cd9653ccd539741b555fb0a46b61558b301d4110412b5bc28b5e3ea6cb5",
+      "url": "https://raw.githubusercontent.com/scikit-image/scikit-image/e8a42ba85aaf5fd9322ef9ca51bc21063b22fcae/skimage/data/astronaut.png",
+      "author": "NASA",
+      "license": "US Government public domain",
+      "metadata": "https://scikit-image.org/docs/0.25.x/api/skimage.data.html#skimage.data.astronaut"
+    },
+    "sources/chelsea.png": {
+      "sha256": "596aa1e7cb875eb79f437e310381d26b338a81c2da23439704a73c4651e8c4bb",
+      "url": "https://raw.githubusercontent.com/scikit-image/scikit-image/e8a42ba85aaf5fd9322ef9ca51bc21063b22fcae/skimage/data/chelsea.png",
+      "author": "Stefan van der Walt",
+      "license": "CC0-1.0",
+      "metadata": "https://scikit-image.org/docs/0.25.x/api/skimage.data.html#skimage.data.chelsea"
+    },
+    "sources/tiny-town.png": {
+      "sha256": "cb909e46bf51deb2906eeeb14b323aa42e861a738a734f449dc460ad682e4ccc",
+      "archive_member": "Sample.png",
+      "url": "https://raw.githubusercontent.com/bill2432/kenney-2d-mirror/0bad91b963b136b84068c03b000397c38b8c9390/packs/tiny-town.zip",
+      "archive_sha256": "9768692dccff1d706408a5aedd6ca4f6cd1409506cbc84cb2f862919764be977",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "metadata": "https://kenney.nl/assets/tiny-town"
+    },
+    "sources/tiny-town-License.txt": {
+      "sha256": "c483c167cc3bdfe17c15f957ff847d409f64d81b410b28783636cf3b2b7814c5",
+      "archive_member": "License.txt",
+      "url": "https://raw.githubusercontent.com/bill2432/kenney-2d-mirror/0bad91b963b136b84068c03b000397c38b8c9390/packs/tiny-town.zip",
+      "archive_sha256": "9768692dccff1d706408a5aedd6ca4f6cd1409506cbc84cb2f862919764be977",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "metadata": "https://kenney.nl/assets/tiny-town"
+    },
+    "sources/tiny-dungeon.png": {
+      "sha256": "2b922fefcaa5728986e0b5c1fb901a51c3e571c39e6bed1a22fa1ffdf504370f",
+      "archive_member": "Sample.png",
+      "url": "https://raw.githubusercontent.com/bill2432/kenney-2d-mirror/0bad91b963b136b84068c03b000397c38b8c9390/packs/tiny-dungeon.zip",
+      "archive_sha256": "c109438ab06f65fd80f9b2686a4cf9c7c11dc64444b47333ec71d602f8bb5fc7",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "metadata": "https://kenney.nl/assets/tiny-dungeon"
+    },
+    "sources/tiny-dungeon-License.txt": {
+      "sha256": "9f574a2f1f636a3db8a0665ba90212f34e2b5e61ecb533d77c05237766374111",
+      "archive_member": "License.txt",
+      "url": "https://raw.githubusercontent.com/bill2432/kenney-2d-mirror/0bad91b963b136b84068c03b000397c38b8c9390/packs/tiny-dungeon.zip",
+      "archive_sha256": "c109438ab06f65fd80f9b2686a4cf9c7c11dc64444b47333ec71d602f8bb5fc7",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "metadata": "https://kenney.nl/assets/tiny-dungeon"
+    },
+    "sources/pixel-platformer.png": {
+      "sha256": "06bb9a3605bf5391ae910b4f8af056e09e7af3db8a1588a7a030f865edc3f233",
+      "archive_member": "SampleB.png",
+      "url": "https://raw.githubusercontent.com/bill2432/kenney-2d-mirror/0bad91b963b136b84068c03b000397c38b8c9390/packs/pixel-platformer.zip",
+      "archive_sha256": "d01a196dbe3cc964e00d83ba3b987df62f332dc9260c9f941b4fbcc9047130f4",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "metadata": "https://kenney.nl/assets/pixel-platformer"
+    },
+    "sources/pixel-platformer-License.txt": {
+      "sha256": "79ab2b701fe8047758bec141b4613084de4b96581279cbfd3d927414430e3dc1",
+      "archive_member": "License.txt",
+      "url": "https://raw.githubusercontent.com/bill2432/kenney-2d-mirror/0bad91b963b136b84068c03b000397c38b8c9390/packs/pixel-platformer.zip",
+      "archive_sha256": "d01a196dbe3cc964e00d83ba3b987df62f332dc9260c9f941b4fbcc9047130f4",
+      "author": "Kenney",
+      "license": "CC0-1.0",
+      "metadata": "https://kenney.nl/assets/pixel-platformer"
+    },
+    "sources/GIMP-COPYING.txt": {
+      "sha256": "e79e9c8a0c85d735ff98185918ec94ed7d175efc377012787aebcf3b80f0d90b",
+      "url": "https://raw.githubusercontent.com/GNOME/gimp/2681ca324f31a6dc3de400b754071ff1acf6c5ce/COPYING"
+    },
+    "sources/Muted.gpl": {
+      "sha256": "dc296fb9f7fe3ee50975c52283f96732107f09f4070aed5444bdd0082bbc43ab",
+      "url": "https://raw.githubusercontent.com/GNOME/gimp/2681ca324f31a6dc3de400b754071ff1acf6c5ce/data/palettes/Muted.gpl",
+      "license": "GPL-3.0-or-later",
+      "license_file": "sources/GIMP-COPYING.txt",
+      "author": "GIMP contributors (upstream distribution)"
+    },
+    "sources/Topographic.gpl": {
+      "sha256": "4044a3c8efeab159299c2f676c584d6ebdd9ee7e8c880d9dfd4991e27de528b5",
+      "url": "https://raw.githubusercontent.com/GNOME/gimp/2681ca324f31a6dc3de400b754071ff1acf6c5ce/data/palettes/Topographic.gpl",
+      "license": "GPL-3.0-or-later",
+      "license_file": "sources/GIMP-COPYING.txt",
+      "author": "M. Davis"
+    },
+    "sources/Plasma.gpl": {
+      "sha256": "c5293b5d88919ec01b13e0b587fdaee253c763ce83f9c7c7da039a395b1ab130",
+      "url": "https://raw.githubusercontent.com/GNOME/gimp/2681ca324f31a6dc3de400b754071ff1acf6c5ce/data/palettes/Plasma.gpl",
+      "license": "GPL-3.0-or-later",
+      "license_file": "sources/GIMP-COPYING.txt",
+      "author": "GIMP contributors (upstream distribution)"
+    },
+    "sources/Royal.gpl": {
+      "sha256": "18e52d4bc0825e4495467f7982dd785f721eaeffa22c7f3f7d08055ef609afd7",
+      "url": "https://raw.githubusercontent.com/GNOME/gimp/2681ca324f31a6dc3de400b754071ff1acf6c5ce/data/palettes/Royal.gpl",
+      "license": "GPL-3.0-or-later",
+      "license_file": "sources/GIMP-COPYING.txt",
+      "author": "GIMP contributors (upstream distribution)"
+    },
+    "sources/Cascade.gpl": {
+      "sha256": "4dd7bf9dc57e3b641c3274c18fbb72c0d29a52e0e6a7ff0bb314a4376a585090",
+      "url": "https://raw.githubusercontent.com/GNOME/gimp/2681ca324f31a6dc3de400b754071ff1acf6c5ce/data/palettes/Cascade.gpl",
+      "license": "GPL-3.0-or-later",
+      "license_file": "sources/GIMP-COPYING.txt",
+      "author": "GIMP contributors (upstream distribution)"
+    },
+    "sources/Named_Colors.gpl": {
+      "sha256": "923c11ee3b4d9c7a3e86fae457b4589542cd65cb243126191c1866d40d8cd3eb",
+      "url": "https://raw.githubusercontent.com/GNOME/gimp/2681ca324f31a6dc3de400b754071ff1acf6c5ce/data/palettes/Named_Colors.gpl",
+      "license": "GPL-3.0-or-later",
+      "license_file": "sources/GIMP-COPYING.txt",
+      "author": "GIMP contributors (upstream distribution)"
+    }
+  },
+  "fixtures": [
+    {
+      "id": "coffee",
+      "split": "dev",
+      "kind": "photo",
+      "width": 128,
+      "height": 128,
+      "palette_source": "sources/Muted.gpl",
+      "palette_colors": 64,
+      "image_source": "sources/coffee.png",
+      "unique_image_colors": 11662,
+      "image_rgb": "dev/coffee.image.rgb",
+      "image_sha256": "e82d5bc72c1d9cd031056264425a9996e2aa3c80aa17113879a4b2a6252ca1ac",
+      "palette_rgb": "dev/coffee.palette.rgb",
+      "palette_sha256": "95c24c0c57075efe9f334ecf616f34291da4411a8d4b0701cfa6ef8c59bb105a"
+    },
+    {
+      "id": "tiny-town",
+      "split": "dev",
+      "kind": "pixel-art",
+      "width": 128,
+      "height": 128,
+      "palette_source": "sources/Topographic.gpl",
+      "palette_colors": 128,
+      "image_source": "sources/tiny-town.png",
+      "unique_image_colors": 245,
+      "image_rgb": "dev/tiny-town.image.rgb",
+      "image_sha256": "ac0ffa594dbb59357530c958cabd33b91245bb92986099a22cf525134370c133",
+      "palette_rgb": "dev/tiny-town.palette.rgb",
+      "palette_sha256": "69b1f9c1c056d38af0ddae686094559e0e3c3d4fc8a4b8ce61adb9661b85e1e2"
+    },
+    {
+      "id": "astronaut",
+      "split": "dev",
+      "kind": "photo",
+      "width": 64,
+      "height": 64,
+      "palette_source": "sources/Plasma.gpl",
+      "palette_colors": 256,
+      "image_source": "sources/astronaut.png",
+      "unique_image_colors": 3435,
+      "image_rgb": "dev/astronaut.image.rgb",
+      "image_sha256": "6851a76d7ae0b32715a0c614dbddc9bcefbff6c374ca8a4d25a970c1ec78fbb7",
+      "palette_rgb": "dev/astronaut.palette.rgb",
+      "palette_sha256": "121dec63b2a7a3e1af4b5401c6cd5fcf54891b3115f469d4e695c7378470bddf"
+    },
+    {
+      "id": "tiny-dungeon",
+      "split": "heldout",
+      "kind": "pixel-art",
+      "width": 128,
+      "height": 128,
+      "palette_source": "sources/Royal.gpl",
+      "palette_colors": 64,
+      "image_source": "sources/tiny-dungeon.png",
+      "unique_image_colors": 172,
+      "image_rgb": "heldout/tiny-dungeon.image.rgb",
+      "image_sha256": "4533be1dfc44d341f8c21217d67954b6ef12407d1d23b623f5a09704fd5b439a",
+      "palette_rgb": "heldout/tiny-dungeon.palette.rgb",
+      "palette_sha256": "eacd5b1e43f4d11cd78d13289642b9491c14c5c47174420113ff211159b55d1a"
+    },
+    {
+      "id": "chelsea",
+      "split": "heldout",
+      "kind": "photo",
+      "width": 128,
+      "height": 128,
+      "palette_source": "sources/Cascade.gpl",
+      "palette_colors": 128,
+      "image_source": "sources/chelsea.png",
+      "unique_image_colors": 10594,
+      "image_rgb": "heldout/chelsea.image.rgb",
+      "image_sha256": "b06687dee091f36ff0875fa37f143d39e2c4f55ba9075425537a4f22e32a2f0d",
+      "palette_rgb": "heldout/chelsea.palette.rgb",
+      "palette_sha256": "f089a3e74de64c46bdbd472050776c7efacc19d3655b8427fb6f125785f5bf7f"
+    },
+    {
+      "id": "pixel-platformer",
+      "split": "heldout",
+      "kind": "pixel-art",
+      "width": 64,
+      "height": 64,
+      "palette_source": "sources/Named_Colors.gpl",
+      "palette_colors": 256,
+      "image_source": "sources/pixel-platformer.png",
+      "unique_image_colors": 65,
+      "image_rgb": "heldout/pixel-platformer.image.rgb",
+      "image_sha256": "2ab190a74d496773f944dff203dcb7d64197824100d9a4db3397cb7d58c6e705",
+      "palette_rgb": "heldout/pixel-platformer.palette.rgb",
+      "palette_sha256": "218adfaf3b7d48b72ce687a05a207a20dd1970ef89fed1238b01248b5a2d046b"
+    },
+    {
+      "id": "repeated",
+      "split": "stress",
+      "kind": "synthetic",
+      "width": 128,
+      "height": 128,
+      "palette_source": "sources/Topographic.gpl",
+      "palette_colors": 128,
+      "period": 32,
+      "unique_image_colors": 32,
+      "image_rgb": "stress/repeated.image.rgb",
+      "image_sha256": "a45426aa5d1dcd6ceafcba4a090099be18fdf5fcb070a2e9f75bf608d4ee9f3b",
+      "palette_rgb": "stress/repeated.palette.rgb",
+      "palette_sha256": "69b1f9c1c056d38af0ddae686094559e0e3c3d4fc8a4b8ce61adb9661b85e1e2"
+    },
+    {
+      "id": "unique",
+      "split": "stress",
+      "kind": "synthetic",
+      "width": 128,
+      "height": 128,
+      "palette_source": "sources/Topographic.gpl",
+      "palette_colors": 128,
+      "period": 16384,
+      "unique_image_colors": 16384,
+      "image_rgb": "stress/unique.image.rgb",
+      "image_sha256": "c677a6f7c2ee95f1a350936c0b91847f12f5408cb917b63cbd3d0e9056dbff15",
+      "palette_rgb": "stress/unique.palette.rgb",
+      "palette_sha256": "69b1f9c1c056d38af0ddae686094559e0e3c3d4fc8a4b8ce61adb9661b85e1e2"
+    }
+  ]
+}

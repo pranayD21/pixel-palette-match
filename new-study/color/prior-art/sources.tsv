@@ -1,0 +1,18 @@
+source	identity_kind	identity	url
+image-q 4.0.0	npm tarball SRI	sha512-PfJGVgIfKQJuq3s0tTDOKtztksibuUEbJQIYT3by6wctQo+Rdlh7ef4evJ5NCdxY4CfMbvFkocEwbl4BF8RlJw==	https://registry.npmjs.org/image-q/-/image-q-4.0.0.tgz
+image-q repository	Git commit	d1a4ac4a3b00c456737a03909b1bb523c569da25	https://github.com/ibezkrovnyi/image-quantization/tree/d1a4ac4a3b00c456737a03909b1bb523c569da25
+colorthief-dataset 0.2.1	crate SHA-256	a60692a50a4e785f113609446d9498eec7c2c106819b920f2b6999ffe91b19b9	https://static.crates.io/crates/colorthief-dataset/colorthief-dataset-0.2.1.crate
+colorthief generator	crate VCS commit	43a393ffeab88b733a310d25bf7d8a4fcb155778	https://github.com/findit-ai/colorthief/tree/43a393ffeab88b733a310d25bf7d8a4fcb155778
+gereeter/dither	Git commit	2875f70410fe5445abc2b6f987fb16d58824613d	https://github.com/gereeter/dither/tree/2875f70410fe5445abc2b6f987fb16d58824613d
+Culori	Git commit	f0bef5725b1c7d95939029285aa3a2830f7684eb	https://github.com/danburzo/culori/tree/f0bef5725b1c7d95939029285aa3a2830f7684eb
+Léonard C	Git commit	83cdecfecbca40e74caceb6b311a846ef0296f7a	https://github.com/michel-leonard/ciede2000-color-matching/blob/83cdecfecbca40e74caceb6b311a846ef0296f7a/ciede-2000.c
+VMAFx v1.0.0-rc.3	Git release commit	40e87b159d37d312066fef83047ae7c64d4ac3b4	https://github.com/VMAFx/vmafx/tree/40e87b159d37d312066fef83047ae7c64d4ac3b4
+VMAFx reviewed HEAD	Git commit	1a52f7f5a825842fa8665a8204d58d906de02c60	https://github.com/VMAFx/vmafx/blob/1a52f7f5a825842fa8665a8204d58d906de02c60/core/src/feature/ciede.c
+SLEEF	Git commit	7623d6cfa2712462880fa63a4d0f0b5f775d1a83	https://github.com/shibatch/sleef/tree/7623d6cfa2712462880fa63a4d0f0b5f775d1a83
+scikit-image	Git commit	52119f7c079d200725812d32f4c8cfe7be1d2d74	https://github.com/scikit-image/scikit-image/tree/52119f7c079d200725812d32f4c8cfe7be1d2d74
+Chafa	Git commit	5358cff420a43378414a63c02aa5eeeafa2b0595	https://github.com/hpjansson/chafa/blob/5358cff420a43378414a63c02aa5eeeafa2b0595/docs/chafa.xml
+xibe article	fetched HTML SHA-256	f823612c002e79fdad602e19206a57c7327cb180aeebac64fefb22d0a3f4777a	https://xibe.ai/blog/why-your-diff-looks-grey/
+Luo et al.	DOI	10.1002/col.1049	https://doi.org/10.1002/col.1049
+Sharma et al. author PDF	SHA-256	903c2838342097fb130a7fdd66a8f5f17d5448d070f9c15cae7e67c358e34410	https://hajim.rochester.edu/ece/sites/gsharma/ciede2000/ciede2000noteCRNA.pdf
+Sharma supplementary test data	SHA-256	44aebb39107128328add54fbef5ac8ee89909e50508f448a1580adea2058a4b8	https://hajim.rochester.edu/ece/sites/gsharma/ciede2000/dataNprograms/ciede2000testdata.txt
+Pereira et al.	DOI	10.1109/TCSVT.2019.2914969	https://doi.org/10.1109/TCSVT.2019.2914969

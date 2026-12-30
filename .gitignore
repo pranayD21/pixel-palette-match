@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+node_modules/
+build/
+*.so
+*.dylib
+*.o
+*.node
+.DS_Store
+mapped.png
